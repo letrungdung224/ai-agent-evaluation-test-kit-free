@@ -1,0 +1,9 @@
+name: Bug report
+description: Report a problem
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
