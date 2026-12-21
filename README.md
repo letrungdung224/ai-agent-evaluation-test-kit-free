@@ -24,3 +24,8 @@ MIT licence. Contributions welcome — see CONTRIBUTING.md.
 ## Download
 
 `GITHUB-AI-AGENT-EVALUATION-TEST-KIT-FREE-V1-1-15.zip` — the current free package (v1.1.15, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
+## Guide / Hướng dẫn
+
+- **English:** Full Vietnamese guide: [`HUONG-DAN-TIENG-VIET.md`](HUONG-DAN-TIENG-VIET.md). Pro edition and all skills by Le Trung Dung: https://www.agensi.io/creators/letrungdung
+- **Tiếng Việt:** Hướng dẫn đầy đủ: [`HUONG-DAN-TIENG-VIET.md`](HUONG-DAN-TIENG-VIET.md). Bản Pro và mọi skill của Lê Trung Dũng: https://www.agensi.io/creators/letrungdung
