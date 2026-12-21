@@ -23,4 +23,4 @@ MIT licence. Contributions welcome — see CONTRIBUTING.md.
 
 ## Download
 
-`GITHUB-AI-AGENT-EVALUATION-TEST-KIT-FREE-V1-1-14.zip` — the current free package (v1.1.14, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+`GITHUB-AI-AGENT-EVALUATION-TEST-KIT-FREE-V1-1-15.zip` — the current free package (v1.1.15, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
